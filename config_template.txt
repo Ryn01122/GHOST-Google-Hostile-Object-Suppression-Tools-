@@ -1,0 +1,43 @@
+{
+    "Global": {
+        "service_account_path": "service_account.json",
+        "admin_email": "admin@example.com"
+    },
+    "CalendarNuke": {
+        "target_groups": [
+            {
+                "name": "Staff",
+                "domain": "example.com"
+            },
+            {
+                "name": "Students",
+                "domain": "students.example.com"
+            }
+        ]
+    },
+    "DocBlocker": {
+        "customer_id": "my_customer",
+        "target_audience_options": [
+            "Students",
+            "Staff",
+            "Both"
+        ],
+        "ou_mappings": {
+            "Students": [
+                "OU_ID_1",
+                "OU_ID_2"
+            ],
+            "Staff": [
+                "OU_ID_3",
+                "OU_ID_4"
+            ],
+            "Both": [
+                "OU_ID_ROOT"
+            ]
+        }
+    },
+    "PhishRemover": {
+        "default_days": 7
+    },
+    "AssetManager": {}
+}
