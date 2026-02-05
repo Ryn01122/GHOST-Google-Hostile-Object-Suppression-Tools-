@@ -41,6 +41,8 @@ Enable Domain-Wide Delegation for the Service Account.
 
 Grant the Service Account the following OAuth Scopes in the Google Admin Console (Security > Access and data control > API controls > Manage Domain Wide Delegation):
 
+https://www.googleapis.com/auth/admin.directory.user.readonly
+
 https://www.googleapis.com/auth/admin.directory.user
 
 https://www.googleapis.com/auth/admin.directory.device.chromeos
